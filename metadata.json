@@ -1,0 +1,6 @@
+{
+  "name": "Hu-Mind Marketing Director Workspace",
+  "description": "Un'area di lavoro professionale per trasformare ogni nuova funzionalità di Hu-Mind in contenuti marketing ad alto valore emotivo e strategico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
